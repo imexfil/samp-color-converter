@@ -1,0 +1,20 @@
+{
+  "name": "samp-color-converter",
+  "version": "1.0.0",
+  "description": "Tiny JavaScript utility for converting HEX colors to SAMP text color format.",
+  "main": "src/sampColorConverter.js",
+  "scripts": {
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "samp",
+    "crmp",
+    "javascript",
+    "hex",
+    "color",
+    "converter",
+    "utility"
+  ],
+  "author": "imexfil",
+  "license": "MIT"
+}
